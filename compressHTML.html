@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>HTML file compression and sharing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@100..900&display=swap" rel="stylesheet">
+  <style>
+    *{
+      font-family: "Exo 2", sans-serif;
+      font-size:30px;
+    }
+    
+    iframe {
+      border: 0px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    div {
+      display: flex;
+      justify-content: center;
+      align-items:center;
+      flex-direction: column;
+    }
+    p,button {
+      display: flex;
+      height: 10%;
+      justify-content: center;
+      align-items: center;
+      margin-top:0;
+      margin-buttom:10px;
+      margin-left:20px;
+      margin-right:20px;
+    }
+    button {
+      top: 20%;
+      border: 5px solid black;
+      border-radius: 5000px;
+      width: 39%;
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lz-string/1.4.4/lz-string.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js"></script>
+</head>
+<body>
+  <div id="display">
+    <input style="top: 0%; left:0%;position:fixed;display: none;" id="upload" type="file" accept=".html">
+    <p style="font-weight: bold;">StringShare</p>
+    <p style="font-size:20px">StringShare is a program that lets users share HTML files without needing to host them anywhere. How? Well, when an HTML file is uploaded, it is compressed into a (relatively) short string and encoded directly into a URL you can copy. When someone opens that URL, StringShare decompresses the data and loads the original HTML file automatically. Long story short, StringShare doesn't require any hosting services or servers to store your HTML file. Yippee!</p>
+    <p>Upload a HTML file here:</p>
+    <button id="uploadButton">upload file</button>
+  </div>
+
+  <script src="compressHTML.js"></script>
+</body>
+</html>
